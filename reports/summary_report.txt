@@ -1,0 +1,6 @@
+total_records: 130
+average_aqi: 232.95
+maximum_aqi: 500
+minimum_aqi: 3
+average_temperature: 29.68
+average_humidity: 59.91
